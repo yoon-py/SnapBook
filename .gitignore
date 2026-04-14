@@ -1,0 +1,16 @@
+node_modules
+.next
+.next-dev
+.expo
+dist
+.DS_Store
+coverage
+apps/admin/.next
+apps/admin/.next-dev
+apps/admin/tsconfig.tsbuildinfo
+apps/mobile/.expo
+apps/mobile/dist
+*.log
+.env
+.env.local
+.env.*.local

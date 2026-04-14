@@ -1,0 +1,5 @@
+{
+  "/api/books/[bookId]/route": "app/api/books/[bookId]/route.js",
+  "/api/upload/route": "app/api/upload/route.js",
+  "/books/[bookId]/page": "app/books/[bookId]/page.js"
+}

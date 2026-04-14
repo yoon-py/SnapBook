@@ -1,0 +1,28 @@
+{
+  "name": "@shortbook/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "if [ -f ../../.env.local ]; then set -a; . ../../.env.local; set +a; fi; expo start -c",
+    "android": "if [ -f ../../.env.local ]; then set -a; . ../../.env.local; set +a; fi; expo start -c --android",
+    "ios": "if [ -f ../../.env.local ]; then set -a; . ../../.env.local; set +a; fi; expo start -c --ios",
+    "typecheck": "tsc --noEmit",
+    "export": "if [ -f ../../.env.local ]; then set -a; . ../../.env.local; set +a; fi; expo export --platform android"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@shortbook/content": "0.1.0",
+    "@supabase/supabase-js": "^2.49.8",
+    "expo": "~54.0.0",
+    "expo-linear-gradient": "~15.0.8",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-gesture-handler": "~2.28.0",
+    "react-native-safe-area-context": "~5.6.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.10",
+    "typescript": "^5.8.0"
+  }
+}

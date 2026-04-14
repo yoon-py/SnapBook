@@ -1,0 +1,25 @@
+{
+  "name": "@shortbook/admin",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "rm -rf .next .next-dev ../../.next ../../.next-dev && if [ -f ../../.env.local ]; then set -a; . ../../.env.local; set +a; fi; next dev -p 3000",
+    "dev:hot": "if [ -f ../../.env.local ]; then set -a; . ../../.env.local; set +a; fi; next dev -p 3000",
+    "build": "rm -rf .next .next-dev ../../.next ../../.next-dev && if [ -f ../../.env.local ]; then set -a; . ../../.env.local; set +a; fi; next build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@shortbook/content": "0.1.0",
+    "@supabase/supabase-js": "^2.49.8",
+    "mammoth": "^1.11.0",
+    "next": "^15.3.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.9",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "typescript": "^5.8.0"
+  }
+}

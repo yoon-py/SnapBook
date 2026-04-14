@@ -1,0 +1,22 @@
+{
+  "name": "shortbook",
+  "version": "0.1.0",
+  "private": true,
+  "main": "apps/mobile/index.js",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:mobile": "npm run start --workspace @shortbook/mobile",
+    "dev:admin": "pid=$(lsof -ti tcp:3000 -sTCP:LISTEN 2>/dev/null || true); if [ -n \"$pid\" ]; then kill $pid; sleep 1; fi; rm -rf apps/admin/.next apps/admin/.next-dev .next .next-dev && npm run dev --workspace @shortbook/admin",
+    "dev:admin:hot": "npm run dev:hot --workspace @shortbook/admin",
+    "dev:admin:fresh": "pid=$(lsof -ti tcp:3000 -sTCP:LISTEN 2>/dev/null || true); if [ -n \"$pid\" ]; then kill $pid; sleep 1; fi; rm -rf apps/admin/.next apps/admin/.next-dev .next .next-dev && npm run dev --workspace @shortbook/admin",
+    "preflight:admin": "node scripts/smoke-stack.mjs",
+    "android": "npm run android --workspace @shortbook/mobile",
+    "ios": "npm run ios --workspace @shortbook/mobile",
+    "typecheck": "npm run typecheck --workspace @shortbook/content && npm run typecheck --workspace @shortbook/mobile && npm run typecheck --workspace @shortbook/admin",
+    "build:admin": "npm run build --workspace @shortbook/admin",
+    "export:mobile": "npm run export --workspace @shortbook/mobile"
+  }
+}
